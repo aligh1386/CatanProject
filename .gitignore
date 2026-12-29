@@ -1,0 +1,136 @@
+# ==========================================
+# Visual Studio / .NET / WinForms .gitignore
+# ==========================================
+
+# --- فایل‌های اختصاصی کاربر ---
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# --- نتایج کامپایل (Build Results) ---
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# --- پوشه کش/تنظیمات Visual Studio ---
+.vs/
+.vscode/
+.idea/
+
+# --- فایل‌های تولیدشده خودکار توسط Visual Studio ---
+Generated\ Files/
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.VisualState.xml
+TestResult.xml
+nunit-*.xml
+
+# --- فایل‌های کامپایل‌شده توسط Visual Studio ---
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*_wpftmp.csproj
+*.log
+*.tlog
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# --- فایل‌های کش Visual C++ ---
+ipch/
+*.aps
+*.ncb
+*.opendb
+*.opensdf
+*.sdf
+*.cachefile
+*.VC.db
+*.VC.VC.opendb
+
+# --- فایل‌های پروفایلر Visual Studio ---
+*.psess
+*.vsp
+*.vspx
+*.sap
+
+# --- فایل‌های ردیابی Visual Studio ---
+*.e2e
+
+# --- نتایج پوشش کد (Code Coverage) ---
+*.coverage
+*.coveragexml
+
+# --- بسته‌های NuGet ---
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+
+# --- فایل‌های کش Visual Studio ---
+*.[Cc]ache
+*.[Cc]ache/
+
+# --- فایل‌های موقت/پشتیبان دیگر ---
+*.dbproj.schemaview
+*.jfm
+*.publishsettings
+*.rptproj.bak
+*.opt
+*.vbw
+*.vbp
+*.dsw
+*.dsp
+
+# --- فایل‌های کش تصویر Windows ---
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+
+# --- فایل‌های نصب‌کننده Windows ---
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# --- میانبرها ---
+*.lnk
+
+# --- سبد بازیافت ---
+$RECYCLE.BIN/
+
+# --- فایل‌های پیکربندی حساس (بر اساس نیاز فعال کنید) ---
+# appsettings.Development.json
+# appsettings.Local.json
+# *.config.user
