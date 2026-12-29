@@ -5,6 +5,8 @@ namespace Catan.Core.Models
 {
     public class Player
     {
+        public List<DevelopmentCard> DevelopmentCards { get; private set; }
+
         // تعیین 5 متغیر برای کلاس پلیر
         public Guid Id { get; set; }
 
@@ -31,6 +33,21 @@ namespace Catan.Core.Models
             PublicPoints = 0;
 
             Resources = new ResourceInventory(); // این باعث میشه هر بازیکن موجودی مخصوص خودشو داشته باشه
+
+            DevelopmentCards = new List<DevelopmentCard>(); // تصال کارت‌ها به Player
+        }
+
+        public void AddDevelopmentCard(DevelopmentCard card)
+        {
+            if (card != null)
+            {
+                DevelopmentCards.Add(card);
+            }
+        }
+
+        public bool RemoveDevelopmentCard(DevelopmentCard card)
+        {
+            return DevelopmentCards.Remove(card);
         }
     }
 }
