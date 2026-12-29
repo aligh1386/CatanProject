@@ -7,4 +7,14 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Catan.Core\Catan.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Networking\" />
+    <Folder Include="GameManager\" />
+    <Folder Include="Storage\" />
+  </ItemGroup>
+
 </Project>

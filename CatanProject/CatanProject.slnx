@@ -1,1 +1,6 @@
-<Solution />
+<Solution>
+  <Project Path="Catan.Client/Catan.Client.csproj" />
+  <Project Path="Catan.Core/Catan.Core.csproj" />
+  <Project Path="Catan.DataStructures/Catan.DataStructures.csproj" />
+  <Project Path="Catan.Server/Catan.Server.csproj" />
+</Solution>

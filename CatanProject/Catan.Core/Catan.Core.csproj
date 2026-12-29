@@ -6,4 +6,13 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Catan.DataStructures\Catan.DataStructures.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="GameLogic\" />
+    <Folder Include="Algorithms\" />
+  </ItemGroup>
+
 </Project>

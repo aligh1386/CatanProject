@@ -6,4 +6,15 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Folder Include="Arrays\" />
+    <Folder Include="LinkedList\" />
+    <Folder Include="HashMap\" />
+    <Folder Include="Heaps\" />
+    <Folder Include="Graphs\" />
+    <Folder Include="Trees\" />
+    <Folder Include="Queue\" />
+    <Folder Include="Stack\" />
+  </ItemGroup>
+
 </Project>
