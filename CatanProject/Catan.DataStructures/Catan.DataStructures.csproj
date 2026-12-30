@@ -12,7 +12,6 @@
     <Folder Include="Heaps\" />
     <Folder Include="Graphs\" />
     <Folder Include="Trees\" />
-    <Folder Include="Queue\" />
   </ItemGroup>
 
 </Project>
