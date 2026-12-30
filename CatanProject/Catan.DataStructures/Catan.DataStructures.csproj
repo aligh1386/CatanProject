@@ -13,7 +13,6 @@
     <Folder Include="Graphs\" />
     <Folder Include="Trees\" />
     <Folder Include="Queue\" />
-    <Folder Include="Stack\" />
   </ItemGroup>
 
 </Project>
