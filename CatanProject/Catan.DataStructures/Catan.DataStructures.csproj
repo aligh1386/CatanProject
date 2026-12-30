@@ -8,7 +8,6 @@
 
   <ItemGroup>
     <Folder Include="Arrays\" />
-    <Folder Include="Heaps\" />
     <Folder Include="Graphs\" />
     <Folder Include="Trees\" />
   </ItemGroup>
